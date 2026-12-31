@@ -1,8 +1,8 @@
 # student1
 This is sample code for learning git &amp; github.
  
-#Teacher
+# Teacher
 Shradha Khapra
 
-#Student
+# Student
 Akansha Sharma
